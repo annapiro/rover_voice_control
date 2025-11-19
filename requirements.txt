@@ -1,0 +1,2 @@
+SpeechRecognition==3.14.3
+vosk==0.3.45
